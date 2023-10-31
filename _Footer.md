@@ -1,0 +1,1 @@
+Graphic & Animation-The most demanding and work-intensive stage of the process, it’s here that you will bring your video to life. Final graphics are created based on your approved storyboard and animated along with accompanying voice over and background music.
